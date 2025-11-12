@@ -1,0 +1,11 @@
+C:\Developer\.NET 8 + Angular\Back End\Entities\bin\Debug\net8.0\Entities.deps.json
+C:\Developer\.NET 8 + Angular\Back End\Entities\bin\Debug\net8.0\Entities.dll
+C:\Developer\.NET 8 + Angular\Back End\Entities\bin\Debug\net8.0\Entities.pdb
+C:\Developer\.NET 8 + Angular\Back End\Entities\obj\Debug\net8.0\Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Developer\.NET 8 + Angular\Back End\Entities\obj\Debug\net8.0\Entities.AssemblyInfoInputs.cache
+C:\Developer\.NET 8 + Angular\Back End\Entities\obj\Debug\net8.0\Entities.AssemblyInfo.cs
+C:\Developer\.NET 8 + Angular\Back End\Entities\obj\Debug\net8.0\Entities.csproj.CoreCompileInputs.cache
+C:\Developer\.NET 8 + Angular\Back End\Entities\obj\Debug\net8.0\Entities.dll
+C:\Developer\.NET 8 + Angular\Back End\Entities\obj\Debug\net8.0\refint\Entities.dll
+C:\Developer\.NET 8 + Angular\Back End\Entities\obj\Debug\net8.0\Entities.pdb
+C:\Developer\.NET 8 + Angular\Back End\Entities\obj\Debug\net8.0\ref\Entities.dll

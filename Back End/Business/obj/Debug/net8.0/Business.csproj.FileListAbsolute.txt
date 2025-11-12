@@ -1,0 +1,17 @@
+C:\Developer\.NET 8 + Angular\Back End\Business\bin\Debug\net8.0\Business.deps.json
+C:\Developer\.NET 8 + Angular\Back End\Business\bin\Debug\net8.0\Business.dll
+C:\Developer\.NET 8 + Angular\Back End\Business\bin\Debug\net8.0\Business.pdb
+C:\Developer\.NET 8 + Angular\Back End\Business\bin\Debug\net8.0\Data.dll
+C:\Developer\.NET 8 + Angular\Back End\Business\bin\Debug\net8.0\Entities.dll
+C:\Developer\.NET 8 + Angular\Back End\Business\bin\Debug\net8.0\Data.pdb
+C:\Developer\.NET 8 + Angular\Back End\Business\bin\Debug\net8.0\Entities.pdb
+C:\Developer\.NET 8 + Angular\Back End\Business\obj\Debug\net8.0\Business.csproj.AssemblyReference.cache
+C:\Developer\.NET 8 + Angular\Back End\Business\obj\Debug\net8.0\Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Developer\.NET 8 + Angular\Back End\Business\obj\Debug\net8.0\Business.AssemblyInfoInputs.cache
+C:\Developer\.NET 8 + Angular\Back End\Business\obj\Debug\net8.0\Business.AssemblyInfo.cs
+C:\Developer\.NET 8 + Angular\Back End\Business\obj\Debug\net8.0\Business.csproj.CoreCompileInputs.cache
+C:\Developer\.NET 8 + Angular\Back End\Business\obj\Debug\net8.0\Business.csproj.Up2Date
+C:\Developer\.NET 8 + Angular\Back End\Business\obj\Debug\net8.0\Business.dll
+C:\Developer\.NET 8 + Angular\Back End\Business\obj\Debug\net8.0\refint\Business.dll
+C:\Developer\.NET 8 + Angular\Back End\Business\obj\Debug\net8.0\Business.pdb
+C:\Developer\.NET 8 + Angular\Back End\Business\obj\Debug\net8.0\ref\Business.dll

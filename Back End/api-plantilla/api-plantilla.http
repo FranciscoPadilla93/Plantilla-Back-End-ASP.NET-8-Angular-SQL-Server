@@ -1,0 +1,6 @@
+@api_plantilla_HostAddress = http://localhost:5274
+
+GET {{api_plantilla_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

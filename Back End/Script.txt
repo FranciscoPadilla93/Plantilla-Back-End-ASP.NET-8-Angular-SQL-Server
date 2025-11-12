@@ -1,0 +1,21 @@
+BACK END
+1. Crear el proyecto ASP.NET Core Web API
+2. Crear los proyectos Data, Entities, Business.
+3. Agregar cadena de conexión en appsettings.json
+4. Agregar referencias de los proyectos: 
+	Business: Data, Entities
+	Data: Entities, Commons
+	Api-plantilla: Business, Entities
+5. Instalar paquetes NuGet:
+	Data: 
+		Microsoft.Extensions.Configuration.Abstractions
+		System.Data.SqlClient
+	Consola:
+		Install-Package Swashbuckle.AspNetCore
+6. Crear Modelo en Entities -> Models
+7. Crear Repositorios en Data -> Repository -> 
+8. Crear servicios en Business -> Services -> 
+9. Crear controladores en Api-plantilla -> Controllers ->
+10. Modificar nuestro Program.cs
+
+FRONT END

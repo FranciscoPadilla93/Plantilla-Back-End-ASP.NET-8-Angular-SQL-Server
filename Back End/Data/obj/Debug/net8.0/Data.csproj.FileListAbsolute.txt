@@ -1,0 +1,15 @@
+C:\Developer\.NET 8 + Angular\Back End\Data\bin\Debug\net8.0\Data.deps.json
+C:\Developer\.NET 8 + Angular\Back End\Data\bin\Debug\net8.0\Data.dll
+C:\Developer\.NET 8 + Angular\Back End\Data\bin\Debug\net8.0\Data.pdb
+C:\Developer\.NET 8 + Angular\Back End\Data\bin\Debug\net8.0\Entities.dll
+C:\Developer\.NET 8 + Angular\Back End\Data\bin\Debug\net8.0\Entities.pdb
+C:\Developer\.NET 8 + Angular\Back End\Data\obj\Debug\net8.0\Data.csproj.AssemblyReference.cache
+C:\Developer\.NET 8 + Angular\Back End\Data\obj\Debug\net8.0\Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Developer\.NET 8 + Angular\Back End\Data\obj\Debug\net8.0\Data.AssemblyInfoInputs.cache
+C:\Developer\.NET 8 + Angular\Back End\Data\obj\Debug\net8.0\Data.AssemblyInfo.cs
+C:\Developer\.NET 8 + Angular\Back End\Data\obj\Debug\net8.0\Data.csproj.CoreCompileInputs.cache
+C:\Developer\.NET 8 + Angular\Back End\Data\obj\Debug\net8.0\Data.csproj.Up2Date
+C:\Developer\.NET 8 + Angular\Back End\Data\obj\Debug\net8.0\Data.dll
+C:\Developer\.NET 8 + Angular\Back End\Data\obj\Debug\net8.0\refint\Data.dll
+C:\Developer\.NET 8 + Angular\Back End\Data\obj\Debug\net8.0\Data.pdb
+C:\Developer\.NET 8 + Angular\Back End\Data\obj\Debug\net8.0\ref\Data.dll
